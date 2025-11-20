@@ -1,0 +1,12 @@
+{
+  "total_analyzed": 6,
+  "avg_local_dr": 32.16,
+  "avg_word_count": 790.0,
+  "cms_distribution": {
+    "null": 4,
+    "WordPress": 2
+  },
+  "schema_usage": 0,
+  "avg_speed_score": 73.33,
+  "schema_usage_pct": 0.0
+}

@@ -1,0 +1,326 @@
+{
+  "domain": "example.com",
+  "url": "https://example.com",
+  "analysis_version": "1.0.0",
+  "core": {
+    "title": "Example Domain",
+    "title_length": 14,
+    "meta_description": "",
+    "meta_description_length": 0,
+    "h1_count": 1,
+    "h2_count": 0,
+    "h3_count": 0,
+    "h4_count": 0,
+    "h5_count": 0,
+    "h6_count": 0,
+    "word_count": 19,
+    "internal_links": [],
+    "external_links": [
+      "https://iana.org/domains/example"
+    ],
+    "anchor_texts": [
+      "Learn more"
+    ],
+    "internal_link_count": 0,
+    "external_link_count": 1,
+    "total_link_count": 1,
+    "anchor_diversity": 1.0,
+    "headings": {
+      "h1": [
+        "Example Domain"
+      ],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": [],
+      "h6": []
+    },
+    "images_count": 0,
+    "meta_tags_count": 0,
+    "top_keywords": [
+      {
+        "keyword": "use",
+        "count": 2
+      },
+      {
+        "keyword": "example",
+        "count": 1
+      },
+      {
+        "keyword": "domainexample",
+        "count": 1
+      },
+      {
+        "keyword": "domainthis",
+        "count": 1
+      },
+      {
+        "keyword": "domain",
+        "count": 1
+      },
+      {
+        "keyword": "documentation",
+        "count": 1
+      },
+      {
+        "keyword": "examples",
+        "count": 1
+      },
+      {
+        "keyword": "without",
+        "count": 1
+      },
+      {
+        "keyword": "needing",
+        "count": 1
+      },
+      {
+        "keyword": "permission",
+        "count": 1
+      },
+      {
+        "keyword": "avoid",
+        "count": 1
+      },
+      {
+        "keyword": "operations",
+        "count": 1
+      },
+      {
+        "keyword": "learn",
+        "count": 1
+      },
+      {
+        "keyword": "more",
+        "count": 1
+      }
+    ]
+  },
+  "ninja": {
+    "meta": {
+      "title": "Example Domain",
+      "title_length": 14,
+      "canonical": "",
+      "meta_tags": {},
+      "description": "",
+      "description_length": 0,
+      "keywords": "",
+      "robots": "",
+      "viewport": "",
+      "google_site_verification": "",
+      "msvalidate": ""
+    },
+    "schema": {
+      "jsonld_blocks": [],
+      "microdata_items": [],
+      "schema_types": []
+    },
+    "social": {
+      "og": {},
+      "twitter": {}
+    },
+    "images": {
+      "images": [],
+      "total_count": 0,
+      "with_alt_count": 0,
+      "alt_coverage_pct": 0
+    },
+    "nap": {
+      "phones": [],
+      "emails": [],
+      "addresses": []
+    },
+    "keywords": [
+      {
+        "keyword": "use",
+        "count": 2,
+        "density_pct": 14.29
+      },
+      {
+        "keyword": "example",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "domainexample",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "domainthis",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "domain",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "documentation",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "examples",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "without",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "needing",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "permission",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "avoid",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "operations",
+        "count": 1,
+        "density_pct": 7.14
+      },
+      {
+        "keyword": "learn",
+        "count": 1,
+        "density_pct": 7.14
+      }
+    ],
+    "content_metrics": {
+      "content_to_code_ratio": 0.273,
+      "paragraph_count": 2,
+      "avg_paragraph_length": 55.5,
+      "thin_content_score": 1.0
+    },
+    "tech_signals": {
+      "cms": null,
+      "frameworks": [],
+      "analytics": [],
+      "tag_managers": []
+    },
+    "spam_signals": {
+      "spam_score": 0.3,
+      "hidden_text": false,
+      "keyword_stuffing": true,
+      "suspicious_links": 0
+    }
+  },
+  "greyguru": {
+    "backlinks": {
+      "total_ref_domains": 1,
+      "total_external_links": 1,
+      "top_ref_domains": [
+        {
+          "domain": "iana.org",
+          "link_count": 1
+        }
+      ],
+      "tld_distribution": {
+        "org": 1
+      },
+      "authority_tlds": {
+        "gov": 0,
+        "edu": 0,
+        "org": 1
+      },
+      "link_diversity": 1.0
+    },
+    "authority": {
+      "local_dr": 20.4,
+      "domain_authority_est": 20.59,
+      "page_authority_est": 20.59,
+      "trust_flow_est": 52.0,
+      "citation_flow_est": 6.93,
+      "explanation": "Estimates based on observable signals only - not official metrics"
+    },
+    "tech_stack": {
+      "cms": null,
+      "server": null,
+      "frameworks": [],
+      "libraries": [],
+      "analytics": [],
+      "tag_managers": [],
+      "cdn": [],
+      "ssl": true
+    },
+    "performance": {
+      "html_size_kb": 0.5,
+      "script_count": 0,
+      "stylesheet_count": 0,
+      "image_count": 0,
+      "estimated_speed_score": 100,
+      "note": "Rough estimate based on resource counts - not actual load time"
+    }
+  },
+  "competitive": {
+    "target_keywords": {
+      "primary_targets": [
+        {
+          "keyword": "example",
+          "signals": 3
+        },
+        {
+          "keyword": "domain",
+          "signals": 2
+        }
+      ],
+      "secondary_targets": []
+    },
+    "content_strategy": {
+      "content_depth": "shallow",
+      "content_type": "informational",
+      "word_count": 19,
+      "section_count": 0,
+      "subsection_count": 0,
+      "topic_clusters": []
+    },
+    "conversion_elements": {
+      "ctas": [],
+      "forms": 0,
+      "phone_links": 0,
+      "email_links": 0,
+      "booking_widgets": false,
+      "chat_widgets": false
+    },
+    "competitive_advantages": [],
+    "opportunities": [
+      {
+        "type": "meta",
+        "issue": "Missing meta description",
+        "impact": "high",
+        "fix": "Add compelling meta description (150-160 chars)"
+      },
+      {
+        "type": "schema",
+        "issue": "No structured data markup",
+        "impact": "high",
+        "fix": "Add LocalBusiness or Organization schema"
+      },
+      {
+        "type": "content",
+        "issue": "Thin content (19 words)",
+        "impact": "high",
+        "fix": "Expand to at least 800 words with valuable information"
+      },
+      {
+        "type": "linking",
+        "issue": "Few internal links",
+        "impact": "medium",
+        "fix": "Add contextual internal links to related pages"
+      }
+    ]
+  },
+  "fetch_status": 200,
+  "analyzed_at": "2025-11-20T11:30:32.582495"
+}

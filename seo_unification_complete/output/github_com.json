@@ -1,0 +1,1226 @@
+{
+  "domain": "github.com",
+  "url": "https://github.com",
+  "analysis_version": "1.0.0",
+  "core": {
+    "title": "GitHub \u00b7 Change is constant. GitHub keeps you ahead. \u00b7 GitHub",
+    "title_length": 61,
+    "meta_description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+    "meta_description_length": 186,
+    "h1_count": 4,
+    "h2_count": 10,
+    "h3_count": 16,
+    "h4_count": 0,
+    "h5_count": 0,
+    "h6_count": 0,
+    "word_count": 1121,
+    "internal_links": [
+      "https://github.com/",
+      "https://github.com/login",
+      "https://github.com/features/copilot",
+      "https://github.com/features/spark",
+      "https://github.com/features/models",
+      "https://github.com/security/advanced-security",
+      "https://github.com/features/actions",
+      "https://github.com/features/codespaces",
+      "https://github.com/features/issues",
+      "https://github.com/features/code-review",
+      "https://github.com/features/discussions",
+      "https://github.com/features/code-search",
+      "https://github.com/why-github",
+      "https://docs.github.com",
+      "https://skills.github.com",
+      "https://github.com/marketplace",
+      "https://github.com/mcp",
+      "https://github.com/features",
+      "https://github.com/enterprise",
+      "https://github.com/team",
+      "https://github.com/enterprise/startups",
+      "https://github.com/solutions/industry/nonprofits",
+      "https://github.com/solutions/use-case/app-modernization",
+      "https://github.com/solutions/use-case/devsecops",
+      "https://github.com/solutions/use-case/devops",
+      "https://github.com/solutions/use-case/ci-cd",
+      "https://github.com/solutions/use-case",
+      "https://github.com/solutions/industry/healthcare",
+      "https://github.com/solutions/industry/financial-services",
+      "https://github.com/solutions/industry/manufacturing",
+      "https://github.com/solutions/industry/government",
+      "https://github.com/solutions/industry",
+      "https://github.com/solutions",
+      "https://github.com/resources/articles?topic=ai",
+      "https://github.com/resources/articles?topic=devops",
+      "https://github.com/resources/articles?topic=security",
+      "https://github.com/resources/articles?topic=software-development",
+      "https://github.com/resources/articles",
+      "https://resources.github.com/learn/pathways",
+      "https://github.com/resources/events",
+      "https://github.com/resources/whitepapers",
+      "https://github.com/customer-stories",
+      "https://github.com/partners",
+      "https://github.com/solutions/executive-insights",
+      "https://github.com/sponsors",
+      "https://github.com/readme",
+      "https://github.com/topics",
+      "https://github.com/trending",
+      "https://github.com/collections",
+      "https://github.com/enterprise",
+      "https://github.com/security/advanced-security",
+      "https://github.com/features/copilot/copilot-business",
+      "https://github.com/premium-support",
+      "https://github.com/pricing",
+      "https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax",
+      "https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax",
+      "https://github.com/login",
+      "https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home",
+      "https://github.com/events/universe/recap",
+      "https://github.com/github-copilot/pro",
+      "https://github.com/features/copilot",
+      "https://github.com/customer-stories/duolingo",
+      "https://github.com/features/actions",
+      "https://github.com/features/codespaces",
+      "https://github.com/mobile",
+      "https://github.com/marketplace",
+      "https://github.com/security/advanced-security",
+      "https://github.com/security/advanced-security/code-security",
+      "https://github.com/security/advanced-security/software-supply-chain",
+      "https://github.com/security/advanced-security/secret-protection",
+      "https://github.com/features/issues",
+      "https://github.com/features/issues",
+      "https://github.com/features/discussions",
+      "https://github.com/features/code-review",
+      "https://github.com/sponsors",
+      "https://github.com/customer-stories/figma",
+      "https://github.com/customer-stories/mercedes-benz",
+      "https://github.com/customer-stories/mercado-libre",
+      "https://github.com/customer-stories",
+      "https://github.com/solutions",
+      "https://github.com/github-copilot/pro",
+      "https://github.com/",
+      "https://github.com/newsletter",
+      "https://github.com/features",
+      "https://github.com/enterprise",
+      "https://github.com/features/copilot",
+      "https://github.com/features/ai",
+      "https://github.com/security",
+      "https://github.com/pricing",
+      "https://github.com/team",
+      "https://resources.github.com",
+      "https://github.com/github/roadmap",
+      "https://resources.github.com/devops/tools/compare",
+      "https://docs.github.com/get-started/exploring-integrations/about-building-integrations",
+      "https://partner.github.com",
+      "https://github.com/edu",
+      "https://cli.github.com",
+      "https://desktop.github.com",
+      "https://github.com/mobile",
+      "https://github.com/marketplace",
+      "https://github.com/mcp",
+      "https://docs.github.com",
+      "https://services.github.com",
+      "https://github.com/enterprise/premium-support",
+      "https://skills.github.com",
+      "https://support.github.com?tags=dotcom-footer",
+      "https://github.com/about",
+      "https://github.com/why-github",
+      "https://github.com/customer-stories?type=enterprise",
+      "https://github.com/readme",
+      "https://github.com/newsroom",
+      "https://github.com/about/diversity",
+      "https://socialimpact.github.com",
+      "https://shop.github.com",
+      "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+      "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+      "https://github.com/github/site-policy/pull/582",
+      "https://github.com/sitemap",
+      "https://github.com/git-guides",
+      "https://github.com/github"
+    ],
+    "external_links": [
+      "https://github.blog",
+      "https://www.gartner.com/reprints/?id=1-2LVTG7RP&ct=250915&st=sb",
+      "https://github.community",
+      "https://www.githubstatus.com",
+      "https://github.blog",
+      "https://github.careers",
+      "https://www.linkedin.com/company/github",
+      "https://www.instagram.com/github",
+      "https://www.youtube.com/github",
+      "https://x.com/github",
+      "https://www.tiktok.com/@github",
+      "https://www.twitch.tv/github"
+    ],
+    "anchor_texts": [
+      "Sign in",
+      "GitHub CopilotWrite better code with AI",
+      "GitHub SparkNewBuild and deploy intelligent apps",
+      "GitHub ModelsNewManage and compare prompts",
+      "GitHub Advanced SecurityFind and fix vulnerabilities",
+      "ActionsAutomate any workflow",
+      "CodespacesInstant dev environments",
+      "IssuesPlan and track work",
+      "Code ReviewManage code changes",
+      "DiscussionsCollaborate outside of code",
+      "Code SearchFind more, search less",
+      "Why GitHub",
+      "Documentation",
+      "GitHub Skills",
+      "Blog",
+      "GitHub Marketplace",
+      "MCP Registry",
+      "View all features",
+      "Enterprises",
+      "Small and medium teams",
+      "Startups",
+      "Nonprofits",
+      "App Modernization",
+      "DevSecOps",
+      "DevOps",
+      "CI/CD",
+      "View all use cases",
+      "Healthcare",
+      "Financial services",
+      "Manufacturing",
+      "Government",
+      "View all industries",
+      "View all solutions",
+      "AI",
+      "DevOps",
+      "Security",
+      "Software Development",
+      "View all",
+      "Learning Pathways",
+      "Events & Webinars",
+      "Ebooks & Whitepapers",
+      "Customer Stories",
+      "Partners",
+      "Executive Insights",
+      "GitHub SponsorsFund open source developers",
+      "The ReadME ProjectGitHub community articles",
+      "Topics",
+      "Trending",
+      "Collections",
+      "Enterprise platformAI-powered developer platform",
+      "GitHub Advanced SecurityEnterprise-grade security features",
+      "Copilot for businessEnterprise-grade AI features",
+      "Premium SupportEnterprise-grade 24/7 support",
+      "Pricing",
+      "Search syntax tips",
+      "documentation",
+      "Sign in",
+      "Sign up",
+      "Explore the latest tools from Universe '25",
+      "Try GitHub Copilot free",
+      "Explore GitHub Copilot",
+      "Read customer story",
+      "Read industry report",
+      "Explore GitHub Actions",
+      "Explore GitHub Codespaces",
+      "Explore GitHub Mobile",
+      "Explore GitHub Marketplace",
+      "Explore GitHub Advanced Security",
+      "Learn about GitHub Code Security",
+      "Learn about Dependabot",
+      "Learn about GitHub Secret Protection",
+      "Explore GitHub Projects",
+      "Explore GitHub Issues",
+      "Explore GitHub Discussions",
+      "Explore code review",
+      "Explore GitHub Sponsors",
+      "TechnologyFigma streamlines development and strengthens securityRead customer story",
+      "AutomotiveMercedes-Benz standardizes source code and automates onboardingRead customer story",
+      "Financial servicesMercado Libre cuts coding time by 50%Read customer story",
+      "Explore customer stories",
+      "View all solutions",
+      "Try GitHub Copilot free",
+      "Subscribe",
+      "Features",
+      "Enterprise",
+      "Copilot",
+      "AI",
+      "Security",
+      "Pricing",
+      "Team",
+      "Resources",
+      "Roadmap",
+      "Compare GitHub",
+      "Developer API",
+      "Partners",
+      "Education",
+      "GitHub CLI",
+      "GitHub Desktop",
+      "GitHub Mobile",
+      "GitHub Marketplace",
+      "MCP Registry",
+      "Docs",
+      "Community Forum",
+      "Professional Services",
+      "Premium Support",
+      "Skills",
+      "Status",
+      "Contact GitHub",
+      "About",
+      "Why GitHub",
+      "Customer stories",
+      "Blog",
+      "The ReadME Project",
+      "Careers",
+      "Newsroom",
+      "Inclusion",
+      "Social Impact",
+      "Shop",
+      "Terms",
+      "Privacy",
+      "(Updated 02/2024)02/2024",
+      "Sitemap",
+      "What is Git?",
+      "GitHub on LinkedIn",
+      "InstagramGitHub on Instagram",
+      "GitHub on YouTube",
+      "GitHub on X",
+      "TikTokGitHub on TikTok",
+      "TwitchGitHub on Twitch",
+      "GitHub\u2019s organization on GitHub"
+    ],
+    "internal_link_count": 120,
+    "external_link_count": 12,
+    "total_link_count": 132,
+    "anchor_diversity": 0.908,
+    "headings": {
+      "h1": [
+        "Search code, repositories, users, issues, pull requests...",
+        "Provide feedback",
+        "Saved searches",
+        "The future of building happens together"
+      ],
+      "h2": [
+        "Navigation Menu",
+        "Use saved searches to filter your results more quickly",
+        "GitHub features",
+        "GitHub customers",
+        "Accelerate your entire workflow",
+        "Built-in application security where found means fixed",
+        "Work together, achieve more",
+        "From startups to enterprises,GitHub scales with teams of any size in any industry.",
+        "Millions of developers and businesses call GitHub home",
+        "Site-wide Links"
+      ],
+      "h3": [
+        "Your AI partner everywhere.Copilot is ready to work with you at each step of the software development lifecycle.",
+        "Automate your path to production",
+        "Code instantly from anywhere",
+        "Keep momentum on the go",
+        "Shape your toolchain",
+        "Apply fixes in seconds.Spend less time debugging and more time building features with Copilot Autofix.",
+        "Plan with clarity.Organize everything from high-level roadmaps to everyday tasks.",
+        "Keep track of your tasks",
+        "Share ideas and ask questions",
+        "Review code changes together",
+        "Fund open source projects",
+        "Subscribe to our developer newsletter",
+        "Platform",
+        "Ecosystem",
+        "Support",
+        "Company"
+      ],
+      "h4": [],
+      "h5": [],
+      "h6": []
+    },
+    "images_count": 25,
+    "meta_tags_count": 0,
+    "top_keywords": [
+      {
+        "keyword": "github",
+        "count": 55
+      },
+      {
+        "keyword": "code",
+        "count": 21
+      },
+      {
+        "keyword": "copilot",
+        "count": 17
+      },
+      {
+        "keyword": "explore",
+        "count": 14
+      },
+      {
+        "keyword": "search",
+        "count": 8
+      },
+      {
+        "keyword": "platform",
+        "count": 7
+      },
+      {
+        "keyword": "security",
+        "count": 7
+      },
+      {
+        "keyword": "customer",
+        "count": 7
+      },
+      {
+        "keyword": "view",
+        "count": 6
+      },
+      {
+        "keyword": "features",
+        "count": 6
+      },
+      {
+        "keyword": "source",
+        "count": 6
+      },
+      {
+        "keyword": "enterprise",
+        "count": 6
+      },
+      {
+        "keyword": "software",
+        "count": 5
+      },
+      {
+        "keyword": "development",
+        "count": 5
+      },
+      {
+        "keyword": "open",
+        "count": 5
+      },
+      {
+        "keyword": "developer",
+        "count": 5
+      },
+      {
+        "keyword": "support",
+        "count": 5
+      },
+      {
+        "keyword": "new",
+        "count": 4
+      },
+      {
+        "keyword": "manage",
+        "count": 4
+      },
+      {
+        "keyword": "issues",
+        "count": 4
+      }
+    ]
+  },
+  "ninja": {
+    "meta": {
+      "title": "GitHub \u00b7 Change is constant. GitHub keeps you ahead. \u00b7 GitHub",
+      "title_length": 61,
+      "canonical": "",
+      "meta_tags": {},
+      "description": "",
+      "description_length": 0,
+      "keywords": "",
+      "robots": "",
+      "viewport": "",
+      "google_site_verification": "",
+      "msvalidate": ""
+    },
+    "schema": {
+      "jsonld_blocks": [],
+      "microdata_items": [],
+      "schema_types": []
+    },
+    "social": {
+      "og": {},
+      "twitter": {}
+    },
+    "images": {
+      "images": [
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/4IfncsgGkGPFESlWXlAWfU/6f671f0ff761cb276c2effced9dca773/eyebrow-banner-duck.png",
+          "alt": "Duck mascot",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "",
+          "has_alt": true,
+          "has_dimensions": false
+        },
+        {
+          "src": "https://github.githubassets.com/assets/particles-de1dd20f3008.png",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/g1XhuDG7foMyNWIEIpGJj/b40a790b854d0803704deb7905b1bd82/logo-duolingo-14477f9e54a6.svg",
+          "alt": "Duolingo",
+          "title": "",
+          "width": "",
+          "height": "32",
+          "loading": "lazy",
+          "has_alt": true,
+          "has_dimensions": true
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/6Qr8Snm4JceoMFRJhapgFa/802ded1d2c486a9d0a4c073d9f8f38f4/logo-gartner-aa8c2e452b64.svg",
+          "alt": "Gartner",
+          "title": "",
+          "width": "",
+          "height": "32",
+          "loading": "lazy",
+          "has_alt": true,
+          "has_dimensions": true
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/1Dt1ncaR6ZM4dQvknFzfBI/e5c2092be5bd53881622eced4fd37564/accordion-1-ce487d44c0bf.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/1uXZYDy7dMcH9QwxuAU06F/1cb167cc60d725b8cf7089faf9a4ed06/accordion-2-730955545f07.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/3xzVZaJhqo3B62R8NeHjX2/e37c81e4f26e9dac2aff1f23a0243087/accordion-3-52ca331d22ea.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/3cgNgdKFqflI27vyDh4Gpa/c459dc8690133e7663b8db2626cf2045/accordion-4-a26744b70ff7.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "https://github.githubassets.com/assets/particles-de1dd20f3008.png",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/5mzhSO4avmXBwkFsMzgXkW/91991e6258f14f54d23840b6c13c3013/hero-64ecd484397f.webp",
+          "alt": "Copilot Autofix identifies vulnerable code and provides an explanation, together with a secure code suggestion to remediate the vulnerability.",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": true,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/6WnLu9nlnemjCltZkd8lCi/b18034be25552e118a36f6617e1f84df/pillar-1-dd667a921f55.webp",
+          "alt": "A security campaign screen displays the campaign\u2019s progress bar with 97% completed of 701 alerts. A total of 23 alerts are left with 13 in progress, and the campaign started 20 days ago. The status below shows that there are 7 days left in the campaign with a due date of November 15, 2024.",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": true,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/1o2Eid4RQteCr6iZ7wVauW/3c04a760442c81036d98e70c0c986a8b/pillar-2-ff69e872920a.webp",
+          "alt": "List of dependencies defined in a requirements .txt file.",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": true,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/3WaMDk5JuZzhaKfpRgibKz/c179c5841373ec1fd37c839bdb24a7b4/pillar-3-0a063e2daae2.webp",
+          "alt": "GitHub push protection confirms and displays an active secret, and blocks the push.",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": true,
+          "has_dimensions": false
+        },
+        {
+          "src": "https://github.githubassets.com/assets/particles-de1dd20f3008.png",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/3ip0mnsbUMonRTsbnnIkOh/a940b7a975a801c8829c113d9799873d/hero-961322485af6.webp",
+          "alt": "A project management dashboard showing tasks for the \u2018OctoArcade Invaders\u2019 project, with tasks grouped under project phase categories like \u2018Prototype,\u2019 \u2018Beta,\u2019 and \u2018Launch\u2019 in a table layout. One of the columns displays sub-issue progress bars with percentages for each issue.",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": true,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/5suLHnkyPm3laA8qENQmMZ/6b267a9e449ae94968dd85c8f96fb64e/accordion-1-38ad6b6d1b20.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/20DkYnWbPsbb8mdDnIs32f/a43850b7e0e8e45ec87761d1ba91e19b/accordion-2-c0a62cfc31a1.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/39mo3IRGhK995HzuwZANhY/cabfd393551e0d2aae92bc105121ca9c/accordion-3-5d5d222f1830.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/7GOAeyecyEQqY12hHwvwXg/69877012458c9d42916b2a18e0e36a37/accordion-4-7abff9233556.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/5m9WKL1QJeiDrnxuL9pBux/f7336610c32283d86c71235c0d54ee16/figma.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/2xNJHobFMxrvAwj534sNMo/753fcd3beb5fd223d1d2ed918b868a5f/figma.svg",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/2so1SgbMPgAN2M091ep1YR/3c268f706e7a53fb79276b863e0c9436/mercedes-benz.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/55wg5e2VhUvAbJBG0coTRy/9ced78d7b1f86bc72f214401ad57e69e/mercedes-benz.svg",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/6qeISSuZ9JWsaytftY1gqk/bd5f4532732d5cf163c8e1a2557f42ba/mercado-libre.webp",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        },
+        {
+          "src": "//images.ctfassets.net/8aevphvgewt8/1kTDnd4nwOET5gPSpPk5z9/dc7d84e7c31e4ece4a9db441728c8e97/mercado-libre.svg",
+          "alt": "",
+          "title": "",
+          "width": "",
+          "height": "",
+          "loading": "lazy",
+          "has_alt": false,
+          "has_dimensions": false
+        }
+      ],
+      "total_count": 25,
+      "with_alt_count": 8,
+      "alt_coverage_pct": 32.0
+    },
+    "nap": {
+      "phones": [],
+      "emails": [],
+      "addresses": []
+    },
+    "keywords": [
+      {
+        "keyword": "github",
+        "count": 55,
+        "density_pct": 6.77
+      },
+      {
+        "keyword": "code",
+        "count": 21,
+        "density_pct": 2.59
+      },
+      {
+        "keyword": "copilot",
+        "count": 17,
+        "density_pct": 2.09
+      },
+      {
+        "keyword": "explore",
+        "count": 14,
+        "density_pct": 1.72
+      },
+      {
+        "keyword": "search",
+        "count": 8,
+        "density_pct": 0.99
+      },
+      {
+        "keyword": "platform",
+        "count": 7,
+        "density_pct": 0.86
+      },
+      {
+        "keyword": "security",
+        "count": 7,
+        "density_pct": 0.86
+      },
+      {
+        "keyword": "customer",
+        "count": 7,
+        "density_pct": 0.86
+      },
+      {
+        "keyword": "view",
+        "count": 6,
+        "density_pct": 0.74
+      },
+      {
+        "keyword": "features",
+        "count": 6,
+        "density_pct": 0.74
+      },
+      {
+        "keyword": "source",
+        "count": 6,
+        "density_pct": 0.74
+      },
+      {
+        "keyword": "enterprise",
+        "count": 6,
+        "density_pct": 0.74
+      },
+      {
+        "keyword": "software",
+        "count": 5,
+        "density_pct": 0.62
+      },
+      {
+        "keyword": "development",
+        "count": 5,
+        "density_pct": 0.62
+      },
+      {
+        "keyword": "open",
+        "count": 5,
+        "density_pct": 0.62
+      },
+      {
+        "keyword": "developer",
+        "count": 5,
+        "density_pct": 0.62
+      },
+      {
+        "keyword": "support",
+        "count": 5,
+        "density_pct": 0.62
+      },
+      {
+        "keyword": "new",
+        "count": 4,
+        "density_pct": 0.49
+      },
+      {
+        "keyword": "manage",
+        "count": 4,
+        "density_pct": 0.49
+      },
+      {
+        "keyword": "issues",
+        "count": 4,
+        "density_pct": 0.49
+      },
+      {
+        "keyword": "work",
+        "count": 4,
+        "density_pct": 0.49
+      },
+      {
+        "keyword": "changes",
+        "count": 4,
+        "density_pct": 0.49
+      },
+      {
+        "keyword": "use",
+        "count": 4,
+        "density_pct": 0.49
+      },
+      {
+        "keyword": "window",
+        "count": 4,
+        "density_pct": 0.49
+      },
+      {
+        "keyword": "tools",
+        "count": 4,
+        "density_pct": 0.49
+      },
+      {
+        "keyword": "sign",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "build",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "advanced",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "find",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "fix",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "vulnerabilities",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "any",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "industry",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "developers",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "project",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "grade",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "requests",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "feedback",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "saved",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "name",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "another",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "tab",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "reload",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "refresh",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "session",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "where",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "faster",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "ask",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "mode",
+        "count": 3,
+        "density_pct": 0.37
+      },
+      {
+        "keyword": "then",
+        "count": 3,
+        "density_pct": 0.37
+      }
+    ],
+    "content_metrics": {
+      "content_to_code_ratio": 0.019,
+      "paragraph_count": 27,
+      "avg_paragraph_length": 80.8,
+      "thin_content_score": 0.0
+    },
+    "tech_signals": {
+      "cms": "Shopify",
+      "frameworks": [
+        "React"
+      ],
+      "analytics": [],
+      "tag_managers": []
+    },
+    "spam_signals": {
+      "spam_score": 0.0,
+      "hidden_text": false,
+      "keyword_stuffing": false,
+      "suspicious_links": 0
+    }
+  },
+  "greyguru": {
+    "backlinks": {
+      "total_ref_domains": 11,
+      "total_external_links": 12,
+      "top_ref_domains": [
+        {
+          "domain": "github.blog",
+          "link_count": 2
+        },
+        {
+          "domain": "gartner.com",
+          "link_count": 1
+        },
+        {
+          "domain": "github.community",
+          "link_count": 1
+        },
+        {
+          "domain": "githubstatus.com",
+          "link_count": 1
+        },
+        {
+          "domain": "github.careers",
+          "link_count": 1
+        },
+        {
+          "domain": "linkedin.com",
+          "link_count": 1
+        },
+        {
+          "domain": "instagram.com",
+          "link_count": 1
+        },
+        {
+          "domain": "youtube.com",
+          "link_count": 1
+        },
+        {
+          "domain": "x.com",
+          "link_count": 1
+        },
+        {
+          "domain": "tiktok.com",
+          "link_count": 1
+        }
+      ],
+      "tld_distribution": {
+        "com": 7,
+        "community": 1,
+        "careers": 1,
+        "tv": 1,
+        "blog": 1
+      },
+      "authority_tlds": {
+        "gov": 0,
+        "edu": 0,
+        "org": 0
+      },
+      "link_diversity": 0.917
+    },
+    "authority": {
+      "local_dr": 46.44,
+      "domain_authority_est": 57.65,
+      "page_authority_est": 67.65,
+      "trust_flow_est": 67.83,
+      "citation_flow_est": 25.65,
+      "explanation": "Estimates based on observable signals only - not official metrics"
+    },
+    "tech_stack": {
+      "cms": null,
+      "server": null,
+      "frameworks": [
+        "React",
+        "Angular"
+      ],
+      "libraries": [],
+      "analytics": [
+        "Google Analytics 4"
+      ],
+      "tag_managers": [],
+      "cdn": [],
+      "ssl": true
+    },
+    "performance": {
+      "html_size_kb": 544.47,
+      "script_count": 0,
+      "stylesheet_count": 0,
+      "image_count": 25,
+      "estimated_speed_score": 60,
+      "note": "Rough estimate based on resource counts - not actual load time"
+    }
+  },
+  "competitive": {
+    "target_keywords": {
+      "primary_targets": [
+        {
+          "keyword": "github",
+          "signals": 2
+        },
+        {
+          "keyword": "change",
+          "signals": 1
+        },
+        {
+          "keyword": "constant",
+          "signals": 1
+        },
+        {
+          "keyword": "search",
+          "signals": 1
+        },
+        {
+          "keyword": "code",
+          "signals": 1
+        },
+        {
+          "keyword": "provide",
+          "signals": 1
+        },
+        {
+          "keyword": "feedback",
+          "signals": 1
+        },
+        {
+          "keyword": "saved",
+          "signals": 1
+        },
+        {
+          "keyword": "searches",
+          "signals": 1
+        },
+        {
+          "keyword": "future",
+          "signals": 1
+        }
+      ],
+      "secondary_targets": [
+        {
+          "keyword": "your",
+          "signals": 2
+        },
+        {
+          "keyword": "github",
+          "signals": 2
+        },
+        {
+          "keyword": "join",
+          "signals": 1
+        },
+        {
+          "keyword": "world",
+          "signals": 1
+        },
+        {
+          "keyword": "most",
+          "signals": 1
+        },
+        {
+          "keyword": "widely",
+          "signals": 1
+        },
+        {
+          "keyword": "adopted",
+          "signals": 1
+        },
+        {
+          "keyword": "navigation",
+          "signals": 1
+        },
+        {
+          "keyword": "menu",
+          "signals": 1
+        },
+        {
+          "keyword": "saved",
+          "signals": 1
+        },
+        {
+          "keyword": "searches",
+          "signals": 1
+        },
+        {
+          "keyword": "filter",
+          "signals": 1
+        },
+        {
+          "keyword": "results",
+          "signals": 1
+        },
+        {
+          "keyword": "more",
+          "signals": 1
+        },
+        {
+          "keyword": "quickly",
+          "signals": 1
+        }
+      ]
+    },
+    "content_strategy": {
+      "content_depth": "moderate",
+      "content_type": "informational",
+      "word_count": 1121,
+      "section_count": 10,
+      "subsection_count": 16,
+      "topic_clusters": [
+        "navigation menu",
+        "use saved searches to filter your results more quickly",
+        "github features",
+        "github customers",
+        "accelerate your entire workflow",
+        "built-in application security where found means fixed",
+        "work together, achieve more",
+        "from startups to enterprises,github scales with teams of any size in any industry.",
+        "millions of developers and businesses call github home",
+        "site-wide links"
+      ]
+    },
+    "conversion_elements": {
+      "ctas": [
+        "Ebooks & Whitepapers",
+        "Sign up",
+        "Try GitHub Copilot free",
+        "Try GitHub Copilot free",
+        "Contact GitHub"
+      ],
+      "forms": 5,
+      "phone_links": 0,
+      "email_links": 0,
+      "booking_widgets": false,
+      "chat_widgets": false
+    },
+    "competitive_advantages": [
+      "Strong internal linking (120 links)",
+      "Includes testimonials/reviews"
+    ],
+    "opportunities": [
+      {
+        "type": "schema",
+        "issue": "No structured data markup",
+        "impact": "high",
+        "fix": "Add LocalBusiness or Organization schema"
+      },
+      {
+        "type": "structure",
+        "issue": "Multiple H1 tags (4)",
+        "impact": "low",
+        "fix": "Use only one H1 per page"
+      }
+    ]
+  },
+  "fetch_status": 200,
+  "analyzed_at": "2025-11-20T11:30:39.547988"
+}

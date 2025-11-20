@@ -1,0 +1,13 @@
+# Sample domains for batch analysis
+# One domain per line, lines starting with # are ignored
+
+example.com
+wikipedia.org
+github.com
+
+# Add your domains below:
+
+psychcareks.com
+hollandpathways.com
+Harmonymedicalclinic.com
+Mhasck.com
